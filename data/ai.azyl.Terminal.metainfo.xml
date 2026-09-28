@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 azyl.ai -->
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<component type="desktop-application">
+  <id>ai.azyl.Terminal</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Azyl Terminal</name>
+  <summary>Clean, minimal, GPU-accelerated terminal</summary>
+  <developer id="ai.azyl">
+    <name>azyl.ai</name>
+  </developer>
+
+  <description>
+    <p>
+      A terminal that stays out of your way. Azyl Terminal is built with GTK 4,
+      libadwaita and VTE, so it looks and feels like part of GNOME, and all
+      drawing happens on the GPU.
+    </p>
+    <ul>
+      <li>Dark, distraction-free look with the Adwaita Mono font</li>
+      <li>Tabs without close buttons, so you can't close one by accident</li>
+      <li>Drag tabs between windows, or out into a window of their own</li>
+      <li>New tabs open in the folder you are working in</li>
+      <li>Ctrl+click to open links</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">ai.azyl.Terminal.desktop</launchable>
+  <provides>
+    <binary>azyl-terminal</binary>
+  </provides>
+
+  <url type="homepage">https://github.com/planetwally/azyl-terminal</url>
+  <url type="bugtracker">https://github.com/planetwally/azyl-terminal/issues</url>
+  <url type="vcs-browser">https://github.com/planetwally/azyl-terminal</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/planetwally/azyl-terminal/main/docs/screenshot.png</image>
+      <caption>Azyl Terminal with two tabs open</caption>
+    </screenshot>
+  </screenshots>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#dcff2e</color>
+    <color type="primary" scheme_preference="dark">#1a1917</color>
+  </branding>
+
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+
+  <content_rating type="oars-1.1"/>
+
+  <releases>
+    <release version="0.1.0" date="2026-09-28">
+      <description>
+        <p>First public release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

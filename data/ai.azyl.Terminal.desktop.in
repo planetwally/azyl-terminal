@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Azyl Terminal
+Comment=A clean, minimal, GPU-accelerated terminal
+Keywords=shell;prompt;command;commandline;cmd;console;
+Exec=@BINDIR@/azyl-terminal
+Icon=ai.azyl.Terminal
+Categories=System;TerminalEmulator;GTK;
+Terminal=false
+StartupNotify=true
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=@BINDIR@/azyl-terminal

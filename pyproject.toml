@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "azyl-terminal"
+dynamic = ["version"]
+description = "A clean, minimal, GPU-accelerated terminal for GNOME"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "azyl.ai" }]
+requires-python = ">=3.11"
+keywords = ["terminal", "terminal-emulator", "gnome", "gtk4", "libadwaita", "vte"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Shells",
+    "Topic :: Terminals :: Terminal Emulators/X Terminals",
+]
+# PyGObject, GTK 4, libadwaita and VTE are not listed here: they come from the
+# distribution's package manager (see README).
+
+[project.urls]
+Homepage = "https://github.com/planetwally/azyl-terminal"
+Issues = "https://github.com/planetwally/azyl-terminal/issues"
+
+[project.scripts]
+azyl-terminal = "azyl_terminal.__main__:main"
+
+[tool.setuptools]
+packages = ["azyl_terminal"]
+
+[tool.setuptools.dynamic]
+version = { attr = "azyl_terminal.VERSION" }
