@@ -1,6 +1,6 @@
 #!/bin/sh
 # SPDX-FileCopyrightText: 2026 azyl.ai
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0
 # Install Azyl Terminal for the current user (no root needed).
 #   ./install.sh            install into ~/.local
 #   ./install.sh uninstall  remove it again

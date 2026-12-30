@@ -7,7 +7,7 @@ name = "azyl-terminal"
 dynamic = ["version"]
 description = "A clean, minimal, GPU-accelerated terminal for GNOME"
 readme = "README.md"
-license = "GPL-3.0-or-later"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 license-files = ["LICENSE"]
 authors = [{ name = "azyl.ai" }]
 requires-python = ">=3.11"

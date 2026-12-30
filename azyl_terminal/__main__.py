@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 azyl.ai
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0
 
 import sys
 

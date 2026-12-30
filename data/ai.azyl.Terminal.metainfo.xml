@@ -4,7 +4,7 @@
 <component type="desktop-application">
   <id>ai.azyl.Terminal</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>GPL-3.0-or-later</project_license>
+  <project_license>LicenseRef-proprietary=https://github.com/planetwally/azyl-terminal/blob/main/LICENSE</project_license>
 
   <name>Azyl Terminal</name>
   <summary>Clean, minimal, GPU-accelerated terminal</summary>

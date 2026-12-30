@@ -108,10 +108,18 @@ install.sh         per-user install
 
 ## Contributing
 
-Issues and pull requests are welcome. The project aims to stay small, so please
-open an issue to discuss new features before starting on them.
+Issues are welcome. The license doesn't allow changing the code without
+permission, so please open an issue before starting on anything.
 
 ## License
 
-Azyl Terminal is free software, released under the
-[GNU General Public License v3.0 or later](LICENSE).
+Source-available under the [PolyForm Strict License 1.0.0](LICENSE). Free for
+noncommercial use: personal projects, research, education, charities and
+government.
+
+Commercial use needs a license: write to [wally@azyl.ai](mailto:wally@azyl.ai).
+So do redistributing Azyl Terminal, changing it, or building something new from
+its code, commercial or not.
+
+Version 0.1.0 was first released under the GNU General Public License v3.0 or
+later. Copies obtained under it keep it.

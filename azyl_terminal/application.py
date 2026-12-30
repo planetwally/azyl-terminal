@@ -1,5 +1,5 @@
 # SPDX-FileCopyrightText: 2026 azyl.ai
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0
 
 from gi.repository import Adw, Gdk, Gio, Gtk
 
@@ -104,6 +104,8 @@ class Application(Adw.Application):
             comments="A clean, minimal, GPU-accelerated terminal for GNOME.",
             website=WEBSITE,
             issue_url=f"{WEBSITE}/issues",
-            license_type=Gtk.License.GPL_3_0,
+            license_type=Gtk.License.CUSTOM,
+            license="Free for noncommercial use under the "
+            f'<a href="{WEBSITE}/blob/main/LICENSE">PolyForm Strict License 1.0.0</a>.',
             copyright="© 2026 azyl.ai",
         ).present(self.get_active_window())

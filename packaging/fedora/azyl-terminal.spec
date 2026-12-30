@@ -1,12 +1,12 @@
 # SPDX-FileCopyrightText: 2026 azyl.ai
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0
 
 Name:           azyl-terminal
 Version:        0.1.0
 Release:        1%{?dist}
 Summary:        Clean, minimal, GPU-accelerated terminal for GNOME
 
-License:        GPL-3.0-or-later
+License:        LicenseRef-PolyForm-Strict-1.0.0
 URL:            https://github.com/planetwally/azyl-terminal
 Source:         %{url}/archive/v%{version}/%{name}-%{version}.tar.gz
 
